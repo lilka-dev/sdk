@@ -113,6 +113,7 @@ private:
     void update();
     void resetState();
     void rebuildCurve();
+    // cppcheck-suppress unusedPrivateFunction
     int32_t calculateSoC(uint32_t vCellMv) const;
     void setDividerResistor(const char* nvsKey, uint32_t& target, uint32_t value);
     void setVoltageThreshold(const char* nvsKey, float& target, float value);
